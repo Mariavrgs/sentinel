@@ -1,0 +1,12 @@
+[project]
+name = "sentinel"
+version = "0.1.0"
+description = "Sentinel SOC desktop dashboard"
+requires-python = ">=3.10"
+dependencies = [
+  "PySide6>=6.7.0",
+  "psutil>=6.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
